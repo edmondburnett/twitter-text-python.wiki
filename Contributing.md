@@ -1,5 +1,3 @@
-Contributing
-------------
 Contributions to the project are welcome! 
 
 All development is done on the `develop` branch.
