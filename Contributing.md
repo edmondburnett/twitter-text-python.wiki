@@ -1,6 +1,6 @@
 Contributions to the project are welcome! 
 
-All development is done on the `develop` branch.
+All development is done on the `master` branch.
 
 First take a look at the [issues](https://github.com/edburnett/twitter-text-python/issues) to see if there are any open bugs or TODO's that require attention. For existing issues it's often best to leave a comment before submitting a pull request in case someone else is already working on it.
 
