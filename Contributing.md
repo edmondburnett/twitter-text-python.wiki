@@ -5,12 +5,13 @@ Contribution guidelines
 
 Generally, we ask that contributors use a standard [fork-branch-pull request](https://gist.github.com/Chaser324/ce0505fbed06b947d962) workflow.
 
-* Create a fork of the main twitter-text-python project
-* Clone the repo to your local workstation
-* Create a new branch with a descriptive name, i.e. `adding-conformance-tests` and make your changes there
-* Create a new Issue in the upstream Github project (if one does not already exist) to discuss the proposed changes
-* Add and run the unit tests if relevant
-* Submit a pull request and reference the issue/ticket
+* Create a fork of the main twitter-text-python project.
+* Clone the repo to your local workstation.
+* Create a new branch with a descriptive name, i.e. `adding-conformance-tests` and make your changes there.
+* Create a new Issue in the upstream Github project (if one does not already exist) to discuss the proposed changes.
+* Add and run the unit tests if relevant.
+* Submit a pull request and reference the issue/ticket.
+* If pull request is accepted and merged, you can delete your fork.
 
 
 New contributors
